@@ -1,0 +1,33 @@
+# Simulation output
+build/
+*.vcd
+*.fst
+
+# Xilinx ISE project and build output
+*.xise
+*.gise
+*.bit
+*.bgn
+*.ncd
+*.ngc
+*.ngd
+*.pcf
+*.twr
+*.twx
+*.map
+*.mrp
+*.par
+*.xrpt
+*.log
+_xmsgs/
+iseconfig/
+xst/
+_ngo/
+xlnx_auto_0_xdb/
+isim/
+*.wdb
+
+# Editors
+.vscode/
+.DS_Store
+Thumbs.db

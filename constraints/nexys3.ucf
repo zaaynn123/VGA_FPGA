@@ -1,0 +1,23 @@
+# Digilent Nexys 3 (Spartan-6 XC6SLX16-CSG324), pins from the board reference manual
+
+## 100 MHz oscillator
+NET "clk" LOC = V10 | IOSTANDARD = LVCMOS33;
+NET "clk" TNM_NET = sys_clk_pin;
+TIMESPEC TS_sys_clk_pin = PERIOD sys_clk_pin 100 MHz HIGH 50%;
+
+## Slide switches SW2-SW0: pattern select
+NET "sw<0>" LOC = T10 | IOSTANDARD = LVCMOS33;    # SW0
+NET "sw<1>" LOC = T9  | IOSTANDARD = LVCMOS33;    # SW1
+NET "sw<2>" LOC = V9  | IOSTANDARD = LVCMOS33;    # SW2
+
+## VGA connector (RGB 3-3-2 resistor DAC)
+NET "red<0>"   LOC = U7 | IOSTANDARD = LVCMOS33;  # RED0
+NET "red<1>"   LOC = V7 | IOSTANDARD = LVCMOS33;  # RED1
+NET "red<2>"   LOC = N7 | IOSTANDARD = LVCMOS33;  # RED2
+NET "green<0>" LOC = P8 | IOSTANDARD = LVCMOS33;  # GRN0
+NET "green<1>" LOC = T6 | IOSTANDARD = LVCMOS33;  # GRN1
+NET "green<2>" LOC = V6 | IOSTANDARD = LVCMOS33;  # GRN2
+NET "blue<0>"  LOC = R7 | IOSTANDARD = LVCMOS33;  # BLU1
+NET "blue<1>"  LOC = T7 | IOSTANDARD = LVCMOS33;  # BLU2
+NET "hsync"    LOC = N6 | IOSTANDARD = LVCMOS33;  # HSYNC
+NET "vsync"    LOC = P7 | IOSTANDARD = LVCMOS33;  # VSYNC

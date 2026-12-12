@@ -1,0 +1,19 @@
+name: simulation
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testbench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Run testbench
+        run: make test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: simulated-patterns
+          path: build/pattern_*.ppm
